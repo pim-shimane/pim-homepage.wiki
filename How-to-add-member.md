@@ -7,8 +7,9 @@
 Gitについて知識がある方は[こちら](https://github.com/pim-shimane/pim-homepage/blob/master/docs/pimhackmemo.md)を参考にしてください。
 
 ## 必要なもの
-* ブラウザ
+* Webブラウザ
 * GitHubアカウント
+* ある程度の時間(5分から20分)とやる気
 
 ## 手順
 ### 1. GitHubアカウントを作成する。  
