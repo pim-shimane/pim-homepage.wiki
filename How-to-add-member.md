@@ -69,7 +69,7 @@ enjoy_work: 15 ## 0から100で趣味よりか仕事よりか
 自分が作成したmdファイルがあることを確認してPull requestsを選択します。
 ![pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.52.24.png?raw=true)
 
-**New pull requests**を選択します。
+**New pull request**を選択します。
 ![new pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.53.00.png?raw=true)
 
 compare: masterの部分で**add-member**を選択します。base: masterはそのままにしてください。
