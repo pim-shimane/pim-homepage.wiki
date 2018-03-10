@@ -1,5 +1,4 @@
 # メンバーをPimホームページに追加する方法
-# (手順に誤りがあったので修正中)
 [Pimホームページのメンバー](https://pim-shimane.com/member/)にメンバー(自分)を追加する手順です。
 
 **ここで説明するやり方はGitを知らない人向けです。**  
@@ -21,7 +20,7 @@ GitHubのアカウント作成は[こちら](https://github.com/join)からど�
 ### 2. メンバーのページファイルを作成する。
 ここからの作業はGitHubにログインしている状態で行ってください。  
 [こちら](https://github.com/pim-shimane/pim-homepage/tree/master/_members)から**Create new file**を選択する。
-![create new file](https://raw.githubusercontent.com/pim-shimane/pim-homepage/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2014.30.40.png)
+![create new file](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2019.27.43.png?raw=true)
   
 **この下の背景の色が変わっているテキストをコピペして情報を書き換えてください。**  
 紛らわしいですが---で囲まれたところでは「 # 」以降がコメントアウトになっていてWebページとしては表示されません。  
@@ -63,11 +62,11 @@ enjoy_work: 15 ## 0から100で趣味よりか仕事よりか
 
 ### 3. 作成したファイルをプロポーズする
 下の方にある**Propose new file**を選択します。
-![commit new file](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.51.46.png?raw=true)
+![propose new file](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2019.36.02.png?raw=true)
   
 ### 4. プルリクエストを作成する
 **Create pull request**を選択します。リポジトリ名やブランチ名はそのままにしてください。
-![create pull  requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.54.22.png?raw=true)
+![create pull  requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2019.39.19.png?raw=true)
 
 **Create pull request**を選択します。コメントはあってもなくてもいいです。
 ![create pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.54.41.png)
