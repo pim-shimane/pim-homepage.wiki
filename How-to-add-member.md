@@ -14,7 +14,7 @@ Gitについて知識がある方は[こちら](https://github.com/pim-shimane/p
 ### 1. GitHubアカウントを作成する。  
 既にアカウントがある方はそれを利用してください。  
 **ただし、このGitHubアカウントで設定されているアバター画像がPimホームページに掲載されるので注意してください。**  
-GitHubのアカウント作成は[こちら](https://github.com/join?source=header)からどうぞ  
+GitHubのアカウント作成は[こちら](https://github.com/join)からどうぞ  
 英語で書かれててよく分からないって人は[ここ](https://qiita.com/rshibasa/items/f62db870ed573ca4dced)を参考にしてください。
 
 ### 2. メンバーのページファイルを作成する。
