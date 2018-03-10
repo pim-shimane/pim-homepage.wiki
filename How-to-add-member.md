@@ -23,13 +23,13 @@ GitHubのアカウント作成は[こちら](https://github.com/join)からど�
 ![create new file](https://raw.githubusercontent.com/pim-shimane/pim-homepage/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2014.30.40.png)
   
 **この下の背景の色が変わっているテキストをコピペして情報を書き換えてください。**  
-紛らわしいですが---で囲まれたところでは「 ## 」がコメントアウトになっていてWebページとしては表示されません。  
+紛らわしいですが---で囲まれたところでは「 # 」以降がコメントアウトになっていてWebページとしては表示されません。  
 ---で囲まれていないところはマークダウン記法と呼ばれる書き方になっています。詳しくは[Google先生](https://www.google.co.jp/search?q=%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%80%E3%82%A6%E3%83%B3+%E6%9B%B8%E3%81%8D%E6%96%B9&rlz=1C5CHFA_enJP725JP725&oq=%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%80%E3%82%A6%E3%83%B3&aqs=chrome.4.69i57j69i61j69i59j0l3.15993j0j7&sourceid=chrome&ie=UTF-8)に聞いてください。
 ```
 ---
-layout: page ##<==書き換えないで
-name: 島大 太郎 ##<==自分の名前
-github: taro ##<==GitHubのアカウント名
+layout: page ## 書き換えないで
+name: 島大 太郎 ## 自分の名前
+github: taro ## GitHubのアカウント名
 soft_hard: 30 ## 0から100でハードウェアかソフトウェアか
 enjoy_work: 15 ## 0から100で趣味よりか仕事よりか
 ---
