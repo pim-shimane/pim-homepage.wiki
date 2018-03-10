@@ -20,7 +20,7 @@ GitHubのアカウント作成は[こちら](https://github.com/join)からど�
   
 ### 2. メンバーのページファイルを作成する。
 ここからの作業はGitHubにログインしている状態で行ってください。  
-[こちら](https://github.com/pim-shimane/pim-homepage/tree/add-member/_members)から**Create new file**を選択する。
+[こちら](https://github.com/pim-shimane/pim-homepage/tree/master/_members)から**Create new file**を選択する。
 ![create new file](https://raw.githubusercontent.com/pim-shimane/pim-homepage/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2014.30.40.png)
   
 **この下の背景の色が変わっているテキストをコピペして情報を書き換えてください。**  
@@ -61,21 +61,12 @@ enjoy_work: 15 ## 0から100で趣味よりか仕事よりか
 ![Edit file](https://raw.githubusercontent.com/pim-shimane/pim-homepage/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.22.34.png)
 
 
-### 3. 作成したファイルをコミットする
-下の方にある**Commit new file**を選択します。ラジオボタンの選択肢は上の方のままにして下さい。
+### 3. 作成したファイルをプロポーズする
+下の方にある**Propose new file**を選択します。
 ![commit new file](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.51.46.png?raw=true)
   
-### 4. add-memberからmasterへプルリクエストする
-自分が作成したmdファイルがあることを確認してPull requestsを選択します。
-![pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.52.24.png?raw=true)
-
-**New pull request**を選択します。
-![new pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.53.00.png?raw=true)
-
-compare: masterの部分で**add-member**を選択します。base: masterはそのままにしてください。
-![new pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.53.59.png?raw=true)
-
-**Create pull request**を選択します。
+### 4. プルリクエストを作成する
+**Create pull request**を選択します。リポジトリ名やブランチ名はそのままにしてください。
 ![create pull  requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.54.22.png?raw=true)
 
 **Create pull request**を選択します。コメントはあってもなくてもいいです。
