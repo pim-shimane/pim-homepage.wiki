@@ -54,7 +54,8 @@ enjoy_work: 15 ## 0から100で趣味よりか仕事よりか
 ## リンク
 - [Github](https://github.com/{{ page.github }})
 ```
-このサンプルだと[こんな感じ](https://pim-shimane.com/members/ShimadaiTaro/)で表示されます。　　  
+このサンプルだと[こんな感じ](https://pim-shimane.com/members/ShimadaiTaro/)で表示されます。 
+ソフトハード・趣味仕事のグラフでどこに表示されるかはプレビューできません。ファイルは後からでも更新可能なので大丈夫です。
 
 **書き換えが終わったらファイル名を自分の名前で半角で「〇〇.md」でつけてください。**
 ![Edit file](https://raw.githubusercontent.com/pim-shimane/pim-homepage/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.22.34.png)
