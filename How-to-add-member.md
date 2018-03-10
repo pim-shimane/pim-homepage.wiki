@@ -66,19 +66,19 @@ enjoy_work: 15 ## 0から100で趣味よりか仕事よりか
 ![commit new file](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.51.46.png?raw=true)
   
 ### 4. コミットしたブランチからmasterへプルリクエストする
-自分が作成したmdファイルがあることを確認してPull requestsを選択する。
+自分が作成したmdファイルがあることを確認してPull requestsを選択します。
 ![pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.52.24.png?raw=true)
 
-**New pull requests**を選択する。
+**New pull requests**を選択します。
 ![new pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.53.00.png?raw=true)
 
-compare: masterの部分で**add-member**を選択する。base: masterはそのままにしてください。
+compare: masterの部分で**add-member**を選択します。base: masterはそのままにしてください。
 ![new pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.53.59.png?raw=true)
 
-**Create pull request**を選択する。
+**Create pull request**を選択します。
 ![create pull  requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.54.22.png?raw=true)
 
-**Create pull request**を選択する。コメントはあってもなくてもいいです。
+**Create pull request**を選択します。コメントはあってもなくてもいいです。
 ![create pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.54.41.png)
 
 この画面が表示されればプルリクエスト完了です。  
