@@ -62,7 +62,7 @@ enjoy_work: 15 ## 0から100で趣味よりか仕事よりか
 
 
 ### 3. 作成したファイルをコミットする
-下の方にある**Commit new file**を選択する。ラジオボタンの選択肢は上の方のままにする。
+下の方にある**Commit new file**を選択します。ラジオボタンの選択肢は上の方のままにして下さい。
 ![commit new file](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.51.46.png?raw=true)
   
 ### 4. コミットしたブランチからmasterへプルリクエストする
@@ -83,7 +83,7 @@ compare: masterの部分で**add-member**を選択します。base: masterはそ
 
 この画面が表示されればプルリクエスト完了です。  
 あとはこのプルリクがマージされるのを待つだけです。マージはページの管理者の人が気づいたらやってくれます。  
-すぐにページが更新して欲しかったら催促して下さい。
+すぐにページが更新して欲しかったら管理者に催促して下さい。
 ![created pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.55.04.png?raw=true)
 
 何かミスがあれば管理者から指摘されるので大丈夫です。お疲れ様でした。
