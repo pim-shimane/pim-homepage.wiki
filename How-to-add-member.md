@@ -65,20 +65,25 @@ enjoy_work: 15 ## 0から100で趣味よりか仕事よりか
 ### 3. 作成したファイルをコミットする
 ![commit new file](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.51.46.png?raw=true)
   
-### 4. コミットしたブランチからmasterへプルリクエストする。
+### 4. コミットしたブランチからmasterへプルリクエストする
 ![pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.52.24.png?raw=true)
 
+**New pull requests**を選択する。
 ![new pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.53.00.png?raw=true)
 
+compare: masterの部分で**add-member**を選択する。base: masterはそのままにしてください。
 ![new pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.53.59.png?raw=true)
 
+**Create pull requests**を選択する。
 ![create pull  requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.54.22.png?raw=true)
 
+**Create pull requests**を選択する。コメントはあってもなくてもいいです。
 ![create pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.54.41.png)
 
+この画面が表示されればプルリクエスト完了です。  
+あとはこのプルリクがマージされるのを待つだけです。マージはページの管理者の人が気づいたらやってくれます。  
+すぐにページが更新して欲しかったら催促して下さい。
 ![created pull requests](https://github.com/pim-shimane/pim-homepage/blob/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2015.55.04.png?raw=true)
-  
-### 5. レビュワーに指定した人のレビュー・マージを待つ
-  
-### 6. ページが反映されていることを確認して終了
+
+何かミスがあれば管理者から指摘されるので大丈夫です。お疲れ様でした。
   
