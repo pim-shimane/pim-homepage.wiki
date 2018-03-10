@@ -18,6 +18,10 @@ GitHubのアカウント作成は[こちら](https://github.com/join)からど�
 英語で書かれててよく分からないって人は[ここ](https://qiita.com/rshibasa/items/f62db870ed573ca4dced)を参考にしてください。
 
 ### 2. メンバーのページファイルを作成する。
+[ここ](https://github.com/pim-shimane/pim-homepage/tree/add-member/_members)からCreate new fileを選択する。
+![create new file](https://raw.githubusercontent.com/pim-shimane/pim-homepage/md-picture/pictute_file/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202018-03-10%2014.30.35.png)
+
+
 
 ### 3. 作成したファイルをコミットする
 
