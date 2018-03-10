@@ -3,7 +3,7 @@
 
 **ここで説明するやり方はGitを知らない人向けです。**  
 なるべく手間がかからない方法でやってます。  
-Gitについて知識がある方は[こちら](https://github.com/pim-shimane/pim-homepage/blob/master/docs/pimhackmemo.md)を参考にしてください。
+Gitについて知識がある方は[こちら](https://github.com/pim-shimane/pim-homepage/wiki/How-to-add-member-for-familiar-with-git)を参考にしてください。
 
 ## 必要なもの
 * PC(スマホでもできますがオススメしません)
